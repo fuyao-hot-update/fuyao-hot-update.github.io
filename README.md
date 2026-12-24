@@ -1,10 +1,12 @@
 <div align="center">
+  <img src="icon-512.png" width="112" alt="聚焦应用图标">
   <h1>聚焦 · 固定更新清单</h1>
-  <p>仅存放「聚焦」的固定更新清单，不存放安装包与源码。</p>
+  <p>固定更新清单托管 · 安装包与使用说明在主仓库</p>
   <p>
-    <a href="https://fuyao-hot-update.github.io/version.js"><img alt="固定更新清单" src="https://img.shields.io/badge/更新清单-version.js-e8384f?style=flat-square"></a>
-    <img alt="GitHub Pages" src="https://img.shields.io/badge/托管-GitHub%20Pages-e99043?style=flat-square">
-    <img alt="Public Read Only" src="https://img.shields.io/badge/访问-公开只读-0078d4?style=flat-square">
+    <a href="https://dzm520.github.io/ths-fupangongju-fuyao-24h/download/"><img alt="下载页" src="https://img.shields.io/badge/下载页-GitHub%20Pages-e8384f?style=flat-square"></a>
+    <a href="https://dzm520.github.io/ths-fupangongju-fuyao-24h/manual/"><img alt="使用说明" src="https://img.shields.io/badge/使用说明-看这一份-e99043?style=flat-square"></a>
+    <a href="https://fuyao-hot-update.github.io/version.js"><img alt="固定更新清单" src="https://img.shields.io/badge/更新清单-version.js-0078d4?style=flat-square"></a>
+    <img alt="Public Read Only" src="https://img.shields.io/badge/访问-公开只读-6b7280?style=flat-square">
   </p>
 </div>
 
@@ -12,13 +14,18 @@
 
 ## 这是什么
 
-`fuyao-hot-update` 是「聚焦」的独立固定更新托管组织。这里只放一个 `version.js`，用来让客户端检查最新版本；以后更换 GitHub 用户名或主仓库名时，固定更新地址不受影响。
+`fuyao-hot-update` 是「聚焦」的独立固定更新托管组织。这里核心只放一个 `version.js`，用来让客户端检查最新版本；以后更换 GitHub 用户名或主仓库名时，固定更新地址不受影响。
+
+## 界面预览
+
+![高频页面预览](preview.jpg)
 
 ## 文件说明
 
 | 文件 | 用途 |
 | --- | --- |
 | [`version.js`](version.js) | 客户端检查更新用的最新版本号、更新说明与安装包地址 |
+| [`icon-512.png`](icon-512.png) / [`preview.jpg`](preview.jpg) | README 展示用的应用图标与界面预览图 |
 
 - 固定更新地址：<https://fuyao-hot-update.github.io/version.js>
 - 安装包与使用说明仍在主仓库：[DZM520/ths-fupangongju-fuyao-24h](https://github.com/DZM520/ths-fupangongju-fuyao-24h)
@@ -32,5 +39,5 @@
 
 ## 安全与声明
 
-- 本仓库只存放公开更新清单，不含 API Key、用户数据或安装包。
+- 本仓库只存放公开更新清单和 README 展示图，不含 API Key、用户数据或安装包。
 - 本项目仅供学习研究，不构成投资建议。
