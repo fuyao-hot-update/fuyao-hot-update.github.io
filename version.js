@@ -1,17 +1,17 @@
 /* 本机更新清单：电脑端服务随项目一起升级，手机 App 通过它判断是否有新版。 */
 window.FuyaoVersion = {
-  version: '13.9.4',
+  version: '13.9.5',
   apk: 'https://github.com/huuohuo/fuyao-hot/releases/latest/download/FuyaoHotLocal.apk',
   exe: 'https://github.com/huuohuo/fuyao-hot/releases/latest/download/FuyaoHotSetupCN.exe',
   date: '2026-12-28',
-  notes: '电脑端「推送云端」遇到同一小时多条记录时，只保留离整点最近的一条，替换云端旧档，与手机同步逻辑一致。',
+  notes: '电脑端「推送云端」把同小时只留离整点最近记录的规则扩展到全部历史，自动清理云端历史旧档。',
   changes: [
-    '推送云端按小时比较本机与云端记录：保留离整点最近的一条，同时清理云端同小时其余旧档及其时点索引。',
-    '云端最近档已完整且不比本机远时不再重复上传；本机整点档更近时直接替换云端旧档，手机同步结果与电脑一致。',
-    '云端缺失或东财名次残缺的小时仍会补传，手机稍后点「立即同步」即可看到完整数据。'
+    '推送云端每次会检查全部云端历史：同一小时只保留离整点最近的一条，其余旧档及其对应的记录文件与时点索引一并清理。',
+    '清理只删除会被手机同步忽略的重复旧档，不改变手机看到的历史数据；最近 24 小时缺失或东财残缺的小时仍照常补传。',
+    '替换保留规则与手机同步一致：按小时比较分钟数，分钟越小越靠近整点；这一小时只有一条记录时原样保留。'
   ],
-  apkSha: '788bcf5178f1e635a847e329873b7d11a0b2e928e980fd669ad9be416454431a',
-  exeSha: '6d50ea6e7c45c0c335336eac608f681652534b31a887c87416eb805d4c0902b7',
+  apkSha: 'bfd983910dd7a8ddd412cbdf2c957d42d74c56f65c5563de442f7c6345175452',
+  exeSha: '3db5b808457f60d604c414748883b4c507e4fc27999f4abbcc5996de16eaa0a0',
   apkSize: '1.8 MB',
   exeSize: '33.7 MB',
   url: 'https://huuohuo.github.io/fuyao-hot/download/'
