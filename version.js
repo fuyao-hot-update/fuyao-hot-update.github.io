@@ -10,7 +10,7 @@ window.FuyaoVersion = {
     '同步进度条保留实时阶段/百分比显示，完成后显示「同步完成 100%」，按钮自动恢复可点。'
   ],
   apkSha: 'd6a9eea3f79105b76d6ad166a62088aa9535ee6b5a08755d022ad3c2c64b5d52',
-  exeSha: 'f4f296bcd01cc9862115d38724140e0731468c345b0d9ef00c961fada584a3f8',
+  exeSha: 'eca44cf417dd45e4f3d4cdb0c4d70c0de8945d7d95dc36e96420b2c8d1a61d87',
   apkSize: '1.8 MB',
   exeSize: '37.8 MB',
   url: 'https://huuohuo.github.io/fuyao-hot/download/'
